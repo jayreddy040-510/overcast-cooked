@@ -1,0 +1,35 @@
+---
+description: Project Development Guidelines
+globs: ["**/*"]
+alwaysApply: true
+---
+
+# overcast-cooked Development Guidelines
+
+Auto-generated from all feature plans. Last updated: 2026-03-25
+
+## Active Technologies
+
+- TypeScript 5.x, Node.js (LTS) for tooling, Next.js 16.x (App Router) + `next`, `react`, `react-dom`, `tailwindcss` v4, `@daily-co/daily-react`, `@daily-co/daily-js`, `jotai` (001-overcast-classroom)
+
+## Project Structure
+
+```text
+src/
+tests/
+```
+
+## Commands
+
+npm test && npm run lint
+
+## Code Style
+
+TypeScript 5.x, Node.js (LTS) for tooling, Next.js 16.x (App Router): Follow standard conventions
+
+## Recent Changes
+
+- 001-overcast-classroom: Added TypeScript 5.x, Node.js (LTS) for tooling, Next.js 16.x (App Router) + `next`, `react`, `react-dom`, `tailwindcss` v4, `@daily-co/daily-react`, `@daily-co/daily-js`, `jotai`
+
+<!-- MANUAL ADDITIONS START -->
+<!-- MANUAL ADDITIONS END -->
